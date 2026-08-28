@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>Medias List</title>
+        <link rel="stylesheet" href="/style.css">
+    </head>
+    <body>
+        <h1>Personal Media Tracker</h1>
+        <h2>All Medias</h2>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Type</th>
+                <th>Status</th>
+                <th>Rating</th>
+                <th>Notes</th>
+                <th>Actions</th>
+                
+            </tr>
+            </thead>
+            <tbody>
+                <%  mediaData.forEach(function(media) { %>
+                <tr>
+                    <td><%= media.id %></td>
+                    <td><%= media.title %></td>
+                    <td><%= media.type %></td>
+                    <td><%= media.status %></td>
+                    <td><%= media.rating %></td>
+                    <td><%= media.notes %></td>
+                    <td><a href="/edit/<%= media.id %>" class="btn btn-edit">Edit</a>
+                    <form action="/delete/<%= media.id %>" method="POST" class="action-form" onsubmit="return confirm('Are you sure?');">
+                        <button type=""submit" class="btn btn-delete">Delete</button>
+                    </form></td>
+
+                </tr>
+            <%});%>
+            </tbody>
+        </table>
+    </body>
+</html>6

@@ -1,0 +1,47 @@
+<HTML>
+    <head>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+        <title>Media Tracker</title>
+        <link rel="stylesheet" href="/style.css">
+    </head>
+    <body>
+        <h1>Personal Media Tracker</h1>
+        
+        <div class="nav-wrapper">
+            <nav>
+                <ul class="nav-list">
+                <image id="icon" src="/icon.jpg" alt="">
+                <li class="nav-item"><a href="/allMedias">All Medias</a></li>
+                <li class="nav-item"><a href="/">Add Media</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <h2>Add a new media</h2>
+        <div class="submit-form-wrapper">
+        <form action="/submit-form" method="post">
+            <label>Title</label> <input id="title" type="text" name="title"> <br>
+            <label>Type</label> <select name="type" id="type">
+                <option value="movie">Movie</option>
+                <option value="tv">TV Show</option>
+                <option value="book">Book</option>
+            </select><br>
+            <label>Status</label>
+            <select name="status" id="status">
+                <option value="want">Want To Watch/Read</option>
+                <option value="progress">In Progress</option>
+                <option value="completed">Completed</option>
+                <option value="dropped">Dropped</option>
+            </select><br>
+            <label>Rating</label> <input id="rating" type="text" name="rating"><br>
+            <label>Notes</label> <textarea id="notes" name="notes"></textarea> <br>
+            <button id="confirmBtn" type="submit" name="button">Confirm</button>
+        </form>
+    </div>
+
+
+
+
+
+    </body>
+</HTML>
